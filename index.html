@@ -1,160 +1,130 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clairmont Partners LLC | Renewable Energy Business Development</title>
+  <meta name="description" content="Clairmont Partners LLC connects qualified renewable-energy professionals with homeowners and businesses seeking energy efficiency and solar solutions." />
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --ink:#0b0f19;
+      --muted:#475569;
+      --line:#e6e8ee;
+      --soft:#f6f7fb;
+      --max:1080px;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+    a{color:inherit}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+    header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#ffffff 0%, #fbfbfe 100%)}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:42px;height:42px;border-radius:12px;
+      background:var(--ink);display:grid;place-items:center;flex:0 0 auto;
+    }
+    .logo svg{width:26px;height:26px}
+    .brand strong{font-size:15px;letter-spacing:.2px}
+    .brand span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+    .nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+    .nav a{text-decoration:none;padding:8px 10px;border:1px solid transparent;border-radius:10px}
+    .nav a:hover{border-color:var(--line);background:#fff}
 
-<title>Clairmont Partners LLC</title>
+    .hero{padding:34px 0 26px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+    h1{font-size:34px;line-height:1.15;margin:0 0 10px;letter-spacing:.2px}
+    .lead{color:var(--muted);line-height:1.6;max-width:70ch;margin:0}
+    .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 12px;font-size:12px;color:var(--muted);margin:14px 0 0}
+    .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .btn{display:inline-block;text-decoration:none;border-radius:12px;padding:10px 14px;font-size:14px;border:1px solid var(--ink);background:var(--ink);color:#fff}
+    .btn.secondary{background:#fff;color:var(--ink);border-color:var(--line)}
 
-<style>
+    .panel{
+      border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:16px
+    }
+    .kv{display:grid;grid-template-columns:140px 1fr;gap:8px 10px;font-size:13px}
+    .kv .k{color:var(--muted)}
+    .kv .v{color:var(--ink)}
+    .note{font-size:12px;color:var(--muted);line-height:1.5;margin:10px 0 0}
 
-body{
-font-family:Arial;
-margin:0;
-background:white;
-color:#111;
-}
+    main{padding:26px 0 50px}
+    section{padding:22px 0;border-bottom:1px solid var(--line)}
+    section:last-child{border-bottom:none}
+    h2{font-size:18px;margin:0 0 10px}
+    p{color:var(--muted);line-height:1.65;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:16px}
+    .card h3{margin:0 0 6px;font-size:15px}
+    .card ul{margin:10px 0 0 18px;color:var(--muted)}
+    .card li{margin:6px 0}
 
-header{
-padding:40px;
-border-bottom:1px solid #eee;
-}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+    @media (max-width:900px){.steps{grid-template-columns:1fr}}
+    .step{border:1px solid var(--line);background:var(--soft);border-radius:var(--radius);padding:16px}
+    .step .n{width:28px;height:28px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;margin-bottom:10px}
+    .step h3{margin:0 0 6px;font-size:15px}
+    .small{font-size:12px;color:var(--muted);line-height:1.55;margin-top:10px}
 
-.container{
-max-width:1000px;
-margin:auto;
-padding:20px;
-}
-
-h1{
-font-size:34px;
-}
-
-h2{
-margin-top:40px;
-}
-
-p{
-line-height:1.6;
-color:#444;
-}
-
-.grid{
-display:grid;
-grid-template-columns:1fr 1fr 1fr;
-gap:20px;
-margin-top:20px;
-}
-
-.card{
-border:1px solid #eee;
-padding:20px;
-border-radius:8px;
-}
-
-footer{
-margin-top:50px;
-padding:30px;
-border-top:1px solid #eee;
-color:#777;
-}
-
-</style>
-
+    footer{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:12px}
+    .footgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width:900px){.footgrid{grid-template-columns:1fr}}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+  </style>
 </head>
 
 <body>
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand" aria-label="Clairmont Partners LLC">
+        <div class="logo" aria-hidden="true">
+          <!-- simple inline logo (no file needed) -->
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M7.2 16.8c2.6 2.6 7 2.6 9.6 0" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M7.2 7.4h9.6" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M12 7.4v9.4" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Clairmont Partners LLC</strong>
+          <span>Renewable Energy Business Development & Introductions</span>
+        </div>
+      </div>
 
-<header class="container">
+      <nav class="nav" aria-label="Sections">
+        <a href="#activities">Activities</a>
+        <a href="#how">How it works</a>
+        <a href="#terms">Commercial terms</a>
+        <a href="#company">Company</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
 
-<h1>Clairmont Partners LLC</h1>
+    <div class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>Connecting Clients with Qualified Renewable-Energy Professionals</h1>
+          <p class="lead">
+            Clairmont Partners LLC operates as a <strong>business development and introduction firm</strong>.
+            We connect homeowners and businesses seeking <strong>energy efficiency</strong> and <strong>renewable energy solutions</strong>
+            with a vetted network of independent professionals (installers, engineering partners, energy advisors).
+          </p>
 
-<p>
-Clairmont Partners LLC connects renewable energy professionals with
-homeowners and businesses seeking energy efficiency and sustainable
-energy solutions.
-</p>
+          <div class="pill">
+            <span>•</span>
+            <span>Focus: solar (PV), energy-efficiency upgrades, and related services</span>
+          </div>
 
-</header>
+          <div class="cta">
+            <a class="btn" href="#contact">Request an introduction</a>
+            <a class="btn secondary" href="#how">See our 3-step process</a>
+          </div>
+        </div>
 
-<section class="container">
-
-<h2>Our Activities</h2>
-
-<div class="grid">
-
-<div class="card">
-<h3>Professional Introduction</h3>
-<p>
-Connecting homeowners and businesses with qualified renewable energy
-professionals and installers.
-</p>
-</div>
-
-<div class="card">
-<h3>Renewable Energy Solutions</h3>
-<p>
-Supporting projects involving solar energy systems and energy efficiency
-improvements.
-</p>
-</div>
-
-<div class="card">
-<h3>Market Development</h3>
-<p>
-Facilitating business opportunities between professionals and clients
-in the renewable energy sector.
-</p>
-</div>
-
-</div>
-
-</section>
-
-<section class="container">
-
-<h2>Clients and Partners</h2>
-
-<p>
-Clairmont Partners collaborates with installers, contractors and
-companies operating in the renewable energy and energy efficiency
-sector.
-</p>
-
-</section>
-
-<section class="container">
-
-<h2>Company Information</h2>
-
-<p>
-Clairmont Partners LLC<br>
-Albuquerque, New Mexico – United States<br>
-Business activity: renewable energy business development.
-</p>
-
-</section>
-
-<section class="container">
-
-<h2>Contact</h2>
-
-<p>
-Email: clairmont.partners@gmx.fr
-</p>
-
-</section>
-
-<footer>
-
-<div class="container">
-
-© Clairmont Partners LLC
-
-</div>
-
-</footer>
-
-</body>
-</html>
+        <aside class="panel
